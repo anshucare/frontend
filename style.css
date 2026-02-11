@@ -1,3 +1,77 @@
+/* Chat Modal Board Styles */
+.chat-modal-board {
+    display: none;
+    position: fixed;
+    bottom: 100px;
+    right: 30px;
+    width: 340px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(37, 211, 102, 0.15);
+    z-index: 2002;
+    overflow: hidden;
+    border: 1.5px solid #25d366;
+    animation: fadeInUp 0.3s;
+}
+.chat-modal-header {
+    background: #25d366;
+    color: #fff;
+    padding: 1rem 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+.close-chat-modal {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.chat-modal-body {
+    padding: 1.2rem;
+    background: #f8faf7;
+    min-height: 120px;
+}
+.chat-message.bot {
+    background: #e9fbe7;
+    color: #1a3a32;
+    padding: 0.8rem 1rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+.chat-message.user-input {
+    display: flex;
+    gap: 0.5rem;
+}
+.chat-message.user-input input {
+    flex: 1;
+    padding: 0.7rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    outline: none;
+}
+.chat-message.user-input button {
+    background: #25d366;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 0 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.chat-message.user-input button:hover {
+    background: #128c7e;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 :root {
     --primary: #1a3a32;
     /* Deep Emerald - professional and grounding */

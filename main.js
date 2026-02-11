@@ -1,3 +1,34 @@
+// Chat Modal Logic
+document.addEventListener('DOMContentLoaded', function () {
+    const chatModal = document.getElementById('chatModalBoard');
+    const openChatBtn = document.getElementById('openChatModal');
+    const closeChatBtn = document.getElementById('closeChatModal');
+    const chatInput = document.getElementById('chatUserInput');
+    const sendBtn = document.getElementById('sendChatMsg');
+    if (openChatBtn && chatModal) {
+        openChatBtn.addEventListener('click', function (e) {
+            e.preventDefault();
+            chatModal.style.display = 'block';
+        });
+    }
+    if (closeChatBtn && chatModal) {
+        closeChatBtn.addEventListener('click', function () {
+            chatModal.style.display = 'none';
+        });
+    }
+    if (chatInput && sendBtn) {
+        sendBtn.addEventListener('click', function () {
+            if (chatInput.value.trim()) {
+                window.open('https://wa.me/917337082606?text=' + encodeURIComponent(chatInput.value), '_blank');
+            }
+        });
+        chatInput.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' && chatInput.value.trim()) {
+                window.open('https://wa.me/917337082606?text=' + encodeURIComponent(chatInput.value), '_blank');
+            }
+        });
+    }
+});
 // Apply Theme Settings immediately to prevent flash of default colors
 function applyTheme() {
     const theme = JSON.parse(localStorage.getItem('anshu-care-theme'));
@@ -38,7 +69,7 @@ const DEFAULT_SITE_CONTENT = {
         phoneLabel: "Helpline",
         address: "123 Herbal Lane, Wellness Quarter, Kolkata, West Bengal 700001",
         addressLabel: "Our Sanctuary",
-        whatsapp: "919876543210",
+        whatsapp: "917337082606",
         instagram: "https://instagram.com",
         youtube: "https://youtube.com"
     },
@@ -91,7 +122,7 @@ const DEFAULT_SITE_CONTENT = {
         ],
         socialLinks: [
             { icon: "fab fa-instagram", url: "https://instagram.com" },
-            { icon: "fab fa-whatsapp", url: "https://wa.me/919876543210" },
+            { icon: "fab fa-whatsapp", url: "https://wa.me/917337082606" },
             { icon: "fab fa-youtube", url: "https://youtube.com" }
         ]
     }

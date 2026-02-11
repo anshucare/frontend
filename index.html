@@ -268,7 +268,7 @@
                 <div style="display: flex; gap: 1.5rem; font-size: 1.5rem;">
                     <a href="#" style="color: var(--white); transition: var(--transition);"><i
                             class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919876543210" style="color: var(--white); transition: var(--transition);"><i
+                    <a href="https://wa.me/917337082606" style="color: var(--white); transition: var(--transition);"><i
                             class="fab fa-whatsapp"></i></a>
                     <a href="#" style="color: var(--white); transition: var(--transition);"><i
                             class="fab fa-youtube"></i></a>
@@ -281,11 +281,32 @@
         </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+
+    <!-- Floating WhatsApp Button (opens chat modal) -->
+    <a href="#" class="whatsapp-float" id="openChatModal">
         <i class="fab fa-whatsapp"></i>
         <span>Chat with us</span>
     </a>
+
+    <!-- Chat Modal -->
+    <div id="chatModalBoard" class="chat-modal-board">
+        <div class="chat-modal-header">
+            <span><i class="fab fa-whatsapp"></i> Chat with us</span>
+            <button id="closeChatModal" class="close-chat-modal">&times;</button>
+        </div>
+        <div class="chat-modal-body">
+            <div class="chat-message bot">Hi there! 👋<br>How can we help you today?</div>
+            <div class="chat-message user-input">
+                <input type="text" id="chatUserInput" placeholder="Type your message..." />
+                <button id="sendChatMsg"><i class="fas fa-paper-plane"></i></button>
+            </div>
+            <div style="margin-top: 1.5rem; text-align: center;">
+                <a href="https://wa.me/917337082606" target="_blank" style="color: #25d366; font-weight: 600; text-decoration: none;">
+                    <i class="fab fa-whatsapp"></i> Continue on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
 
     <!-- Cart Modal Shell -->
     <div class="cart-overlay" id="cartOverlay"></div>
